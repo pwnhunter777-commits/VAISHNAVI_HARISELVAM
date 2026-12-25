@@ -7,7 +7,7 @@ export function Footer() {
   };
 
   return (
-    <footer className="bg-[#0F172A] text-slate-300">
+    <footer className="bg-[#0F172A] dark:bg-[#070C17] text-slate-300 border-t border-transparent dark:border-slate-800/80 transition-colors duration-200">
       <div className="max-w-6xl mx-auto px-5 sm:px-8 py-12 sm:py-14">
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-8 pb-8 border-b border-slate-800">
           <div>

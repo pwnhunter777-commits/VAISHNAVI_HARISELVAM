@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
 
 @theme {
   --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
@@ -25,6 +26,11 @@
     scroll-padding-top: 5rem;
   }
 
+  html.dark {
+    color: #f1f5f9;
+    background-color: #0b1220;
+  }
+
   h1,
   h2,
   h3,
@@ -36,6 +42,10 @@
   :focus-visible {
     outline: 2px solid var(--color-medical-blue);
     outline-offset: 2px;
+  }
+
+  html.dark :focus-visible {
+    outline-color: #38bdf8;
   }
 }
 
